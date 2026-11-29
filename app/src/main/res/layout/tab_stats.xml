@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:layoutDirection="rtl"
+    android:textDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            style="@style/SectionTitle"
+            android:layout_marginTop="4dp"
+            android:text="@string/stats_title" />
+
+        <LinearLayout style="@style/StatRow">
+            <com.google.android.material.card.MaterialCardView style="@style/StatTile">
+                <LinearLayout style="@style/StatInner">
+                    <TextView android:id="@+id/tvStatToday" style="@style/StatValue" />
+                    <TextView style="@style/StatLabel" android:text="@string/stat_today" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView style="@style/StatTile">
+                <LinearLayout style="@style/StatInner">
+                    <TextView android:id="@+id/tvStatWeek" style="@style/StatValue" />
+                    <TextView style="@style/StatLabel" android:text="@string/stat_week" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <LinearLayout style="@style/StatRow">
+            <com.google.android.material.card.MaterialCardView style="@style/StatTile">
+                <LinearLayout style="@style/StatInner">
+                    <TextView android:id="@+id/tvStatMonth" style="@style/StatValue" />
+                    <TextView style="@style/StatLabel" android:text="@string/stat_month" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView style="@style/StatTile">
+                <LinearLayout style="@style/StatInner">
+                    <TextView android:id="@+id/tvStatTotal" style="@style/StatValue" />
+                    <TextView style="@style/StatLabel" android:text="@string/stat_total" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <LinearLayout style="@style/StatRow">
+            <com.google.android.material.card.MaterialCardView style="@style/StatTile">
+                <LinearLayout style="@style/StatInner">
+                    <TextView android:id="@+id/tvStatStreak" style="@style/StatValue" />
+                    <TextView style="@style/StatLabel" android:text="@string/stat_streak" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView style="@style/StatTile">
+                <LinearLayout style="@style/StatInner">
+                    <TextView android:id="@+id/tvStatBestStreak" style="@style/StatValue" />
+                    <TextView style="@style/StatLabel" android:text="@string/stat_best_streak" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <LinearLayout style="@style/StatRow">
+            <com.google.android.material.card.MaterialCardView style="@style/StatTile">
+                <LinearLayout style="@style/StatInner">
+                    <TextView android:id="@+id/tvStatBestDay" style="@style/StatValue" />
+                    <TextView style="@style/StatLabel" android:text="@string/stat_best_day" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView style="@style/StatTile">
+                <LinearLayout style="@style/StatInner">
+                    <TextView android:id="@+id/tvStatDays" style="@style/StatValue" />
+                    <TextView style="@style/StatLabel" android:text="@string/stat_days" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <!-- Chart -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="@string/chart_title" />
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/toggleRange"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:selectionRequired="true"
+            app:singleSelection="true"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRange7"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/range_7" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRange30"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/range_30" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+        <com.salat.nabi.BarChartView
+            android:id="@+id/chart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" />
+
+        <!-- Achievements -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="@string/ach_title" />
+
+        <TextView
+            android:id="@+id/tvAchSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:id="@+id/achContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnShare"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/share_stats_btn" />
+    </LinearLayout>
+</ScrollView>

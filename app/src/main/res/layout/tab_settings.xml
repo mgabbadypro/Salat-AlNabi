@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:layoutDirection="rtl"
+    android:textDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Reminder timing -->
+        <TextView
+            style="@style/SectionTitle"
+            android:layout_marginTop="4dp"
+            android:text="@string/section_reminder" />
+
+        <TextView
+            style="@style/SubLabel"
+            android:text="@string/remind_every" />
+
+        <Spinner
+            android:id="@+id/spinnerInterval"
+            android:layout_width="match_parent"
+            android:layout_height="56dp" />
+
+        <TextView
+            android:id="@+id/tvIntervalNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/short_interval_note"
+            android:textColor="?attr/colorPrimary"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchAlign"
+            style="@style/SettingSwitch"
+            android:text="@string/align_clock" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchExact"
+            style="@style/SettingSwitch"
+            android:text="@string/exact_alarm" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchFriday"
+            style="@style/SettingSwitch"
+            android:text="@string/friday_boost" />
+
+        <!-- Notification -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTest"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:text="@string/btn_test" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSound"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:text="@string/btn_sound" />
+        </LinearLayout>
+
+        <!-- Voice -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="@string/section_voice" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchVoice"
+            style="@style/SettingSwitch"
+            android:text="@string/voice_enable" />
+
+        <TextView
+            style="@style/SubLabel"
+            android:text="@string/voice_source" />
+
+        <Spinner
+            android:id="@+id/spinnerVoiceMode"
+            android:layout_width="match_parent"
+            android:layout_height="56dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPickAudio"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/voice_pick" />
+
+        <TextView
+            android:id="@+id/tvVoiceFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tvRepeatLabel"
+            style="@style/SubLabel"
+            android:text="@string/voice_repeat" />
+
+        <Spinner
+            android:id="@+id/spinnerRepeat"
+            android:layout_width="match_parent"
+            android:layout_height="56dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTestVoice"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/voice_test" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:alpha="0.75"
+            android:text="@string/voice_note"
+            android:textSize="12sp" />
+
+        <!-- Quiet hours -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="@string/section_quiet" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchQuiet"
+            style="@style/SettingSwitch"
+            android:text="@string/quiet_enable" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnQuietStart"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnQuietEnd"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+        <!-- General -->
+        <TextView
+            style="@style/SectionTitle"
+            android:text="@string/section_general" />
+
+        <TextView
+            style="@style/SubLabel"
+            android:text="@string/daily_goal" />
+
+        <Spinner
+            android:id="@+id/spinnerGoal"
+            android:layout_width="match_parent"
+            android:layout_height="56dp" />
+
+        <TextView
+            style="@style/SubLabel"
+            android:text="@string/theme_label" />
+
+        <Spinner
+            android:id="@+id/spinnerTheme"
+            android:layout_width="match_parent"
+            android:layout_height="56dp" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchDigits"
+            style="@style/SettingSwitch"
+            android:text="@string/arabic_digits" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPhrases"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/phrases_btn" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBattery"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/battery_note"
+            android:textSize="13sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReset"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/reset_btn"
+            android:textColor="#B3261E" />
+    </LinearLayout>
+</ScrollView>

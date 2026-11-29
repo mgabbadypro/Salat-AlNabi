@@ -1,0 +1,16 @@
+# Gradle / Android build outputs
+.gradle/
+**/build/
+local.properties
+
+# Signing material — NEVER commit these files
+*.jks
+*.keystore
+app/release.keystore
+signing_key.txt
+
+# IDE / OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
